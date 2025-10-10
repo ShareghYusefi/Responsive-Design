@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Responsive Design</title>
+  </head>
+  <body>
+    <h1>Responsive Design</h1>
+    <!-- We can use srcset attribute with multiple images that have different resolution -->
+    <!-- Apple devices have 2x resolution so we should provide images with 2x resolution -->
+
+    <img
+      src="butterfly_640X360.jpg"
+      alt="A butterfly"
+      srcset="
+        butterfly_640X360.jpg    480w,
+        butterfly_1280X720.jpg  1000w,
+        butterfly_1920X1080.jpg 1920w
+      "
+    />
+  </body>
+</html>
