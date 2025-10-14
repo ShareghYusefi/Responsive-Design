@@ -4,13 +4,23 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Responsive Design</title>
+    <style>
+      .background_butterfly {
+        width: 100%;
+        height: 250px;
+        background-image: url("butterfly_640X360.jpg");
+        background-repeat: no-repeat;
+        /* cover keeps the aspect radio of the image while spanning the width of the containing element */
+        background-size: cover;
+      }
+    </style>
   </head>
   <body>
     <h1>Responsive Design</h1>
     <!-- We can use srcset attribute with multiple images that have different resolution -->
     <!-- Apple devices have 2x resolution so we should provide images with 2x resolution -->
 
-    <img
+    <!-- <img
       src="butterfly_640X360.jpg"
       alt="A butterfly"
       srcset="
@@ -18,6 +28,8 @@
         butterfly_1280X720.jpg  1000w,
         butterfly_1920X1080.jpg 1920w
       "
-    />
+    /> -->
+
+    <div class="background_butterfly"></div>
   </body>
 </html>
